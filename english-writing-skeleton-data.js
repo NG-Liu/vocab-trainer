@@ -6,7 +6,81 @@
 // ⚠️ 章名不许含「·」（casualChapterOf 按第一个「·」切章）。
 // ⚠️ 背面用 ** 标关键处，不要用反引号（不走 markdown 渲染，会照原样显示）。
 // 维护方式：改句子只动本文件；改完记得 APP_VERSION / index.html / sw.js 三处升版。
+//
+// v174：新增「传统文化」章（13 张，摆在全书最前）。
+//   来源是用户 2026-12-04 手写的一页语料，**不在 08-背诵总表.md 里**，所以这一章的真源就是本文件。
+//   与其余 8 章格式不同：本章是「中译英」卡 —— 正面只放中文译文，背面放英文句子 + 用法，
+//   句位编号退到第三个字段（卡片提示行 / 目录页显示），这样正面看不到任何英文提示。
+//   原稿 3 处语病已修：①Contain…tend 双谓语（补 that carry）；②breathe new life into **a** tradition；
+//   ③traditional craft 配 from…to… 要复数 crafts。改法都写进了对应卡的「用法」行，方便回头对原稿。
 window.ENGLISH_SKELETON_ENTRIES = [
+  // ── 传统文化（13，中译英）──
+  [
+    "中国拥有丰富的非物质文化遗产。",
+    "China **boasts a rich intangible cultural heritage**.\n\n用法：boast 比 has 有底气，作「拥有（值得骄傲的东西）」；heritage 不可数，不加 a，但可以加 rich / cultural。",
+    "传统文化 · ① 开篇（底子）"
+  ],
+  [
+    "随着老一辈相继离世，承载着宝贵传统技艺的手艺正在失传。",
+    "**Crafts that carry** valuable traditional skills tend to be lost as older generations pass away.\n\n用法：that carry 是定语从句，**不能省**——省掉就成了 Contain … tend 的双谓语（原稿的病根）。tend to 后接动词原形；as 引导伴随。",
+    "传统文化 · ② 困境（失传）"
+  ],
+  [
+    "我们应当主动承担起传承文化遗产的责任。",
+    "We should **take the initiative to inherit** our cultural heritage.\n\n用法：take the initiative to do sth 是固定搭配，initiative 用单数；inherit 只带一个宾语，后面不再加 from。",
+    "传统文化 · ③ 措施（主动传承）"
+  ],
+  [
+    "我们有责任保护这些传统，不让它们随时间消失。",
+    "**It is our duty to preserve these traditions** before they fade away.\n\n用法：It is our duty to do 用形式主语把长不定式后置；before 从句用**一般现在时**表将来，不加 will。",
+    "传统文化 · ④ 措施（保护）"
+  ],
+  [
+    "借助现代平台或人工智能技术，我们可以把它们介绍给更广泛的受众。",
+    "**Through modern platforms or AI technologies**, we can **introduce them to a wider audience**.\n\n用法：介词短语提前，逗号后主句主语紧跟；audience 是集合名词，a wider audience **不加 s**。",
+    "传统文化 · ⑤ 措施（传播）"
+  ],
+  [
+    "他们的做法正是古老智慧与现代技术的融合。",
+    "Their work is a **fusion of ancient wisdom and modern technology**.\n\n用法：a fusion of A and B，of 后两项并列，and 不能换成 with。",
+    "传统文化 · ⑥ 论点（融合）"
+  ],
+  [
+    "数字技术为传统工艺注入了新的生命。",
+    "Digital technology **breathes new life into traditional craft**.\n\n用法：breathe new life into sth 固定搭配；主语第三人称单数，动词加 -s（breaths 是名词，别写混）。",
+    "传统文化 · ⑦ 论点（注入生机）"
+  ],
+  [
+    "这是一门历史悠久的传统，而不是一时的风尚。",
+    "It is **a time-honored tradition** rather than a passing fashion.\n\n用法：time-honored 带连字符，只作定语；rather than 前后**同类同形**（都是名词短语）。",
+    "传统文化 · ⑧ 论点（历史悠久）"
+  ],
+  [
+    "传统文化的传承不是一代人的任务，而是一场接力。",
+    "**The inheritance of traditional culture** is not a one-generation task but a relay.\n\n用法：inheritance 不可数，不加 a；not A but B 两侧结构对齐（都是名词短语）。",
+    "传统文化 · ⑨ 主题（传承）"
+  ],
+  [
+    "只有这样，传统文化才能持续繁荣，而不是沦为静止的博物馆展品。",
+    "**Only in this way can** traditional culture **continue to thrive rather than become** a static museum exhibit.\n\n用法：Only + 状语置句首要**部分倒装**（can 提到主语前）；rather than 后接动词原形 become，与 continue 并列。",
+    "传统文化 · ⑩ 论点（活态）"
+  ],
+  [
+    "我们必须把它完整地传给子孙后代。",
+    "We must **pass it down to future generations**.\n\n用法：代词作宾语要放**中间**——pass it down，不是 pass down it；generations 用复数。",
+    "传统文化 · ⑪ 措施（传给后代）"
+  ],
+  [
+    "年轻匠人正在拥抱传统工艺，从木雕到锻打。",
+    "Young makers are **embracing traditional crafts ranging from wood carving to forging**.\n\n用法：craft 指**多门**手艺用复数 crafts；ranging from A to B 作后置定语，不加 which are。",
+    "传统文化 · ⑫ 例证（年轻匠人）"
+  ],
+  [
+    "每个人都应牢记，传统文化与艺术是我们文明的根。",
+    "**Everyone should bear in mind that** traditional culture and art **are the roots of our civilization**.\n\n用法：bear in mind that 后接**完整从句**；主语是 culture and art 两项，谓语用 are。",
+    "传统文化 · ⑬ 收尾（文明之根）"
+  ],
+
   // ── 首段图画（6）
   [
     "① 图画首段开篇句",
