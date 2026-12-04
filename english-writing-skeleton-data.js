@@ -13,6 +13,8 @@
 //   **不加用法注释、不加句位编号**（用户 2026-12-04 明确要求：就用原来短语的形式，不要其他注释）。
 //   第三字段只写章名「传统文化」，目录页因此只有一组，卡片提示行也只显示这个词。
 //   原稿只动过两处硬错：② 删掉多余的 Contain（原句 Contain … tend 双谓语），⑦ 补冠词 a。
+// v176：新增「环境与社会责任」章（17 张，排在传统文化之后当第二组）。
+//   同一套中译英规则：正面中文、背面原英文短语，不加注释、不加编号；原稿无硬错，一字未改。
 window.ENGLISH_SKELETON_ENTRIES = [
   // ── 传统文化（13，中译英）──
   [
@@ -79,6 +81,93 @@ window.ENGLISH_SKELETON_ENTRIES = [
     "每个人都应牢记，传统文化与艺术是我们文明的根",
     "Everyone should bear in mind that traditional culture and art are the roots of our civilization",
     "传统文化"
+  ],
+
+  // ── 环境与社会责任（17，中译英）──
+  [
+    "维护和保护环境",
+    "maintain and protect the environment",
+    "环境与社会责任"
+  ],
+  [
+    "不愿承担任何社会责任",
+    "be unwilling to take on any amount of social duty",
+    "环境与社会责任"
+  ],
+  [
+    "捡拾垃圾",
+    "Picking up the litter",
+    "环境与社会责任"
+  ],
+  [
+    "地球好比我们共同的家园，需要我们去呵护和热爱",
+    "the earth can be likened to our shared homeland which requires our care and love",
+    "环境与社会责任"
+  ],
+  [
+    "同时，我们需要一个干净舒适的环境，它能带给我们健康，激发我们对生活的热情，帮助我们创造美好的未来",
+    "Meanwhile, we need a clean and comfortable environment, which can bring us health, inspire our passion for life, and help us create a promising future.",
+    "环境与社会责任"
+  ],
+  [
+    "鼓励居民在日常生活中行善，批评那些拒绝承担社会责任的人",
+    "encourage residents to do good deeds in daily life and criticize those who refuse to shoulder any social obligation.",
+    "环境与社会责任"
+  ],
+  [
+    "遵循道德准则",
+    "follow moral values",
+    "环境与社会责任"
+  ],
+  [
+    "废水排放",
+    "wastewater discharge",
+    "环境与社会责任"
+  ],
+  [
+    "汽车尾气排放",
+    "vehicle exhaust emission",
+    "环境与社会责任"
+  ],
+  [
+    "工业废弃物",
+    "industrial waste",
+    "环境与社会责任"
+  ],
+  [
+    "生活垃圾",
+    "household garbage",
+    "环境与社会责任"
+  ],
+  [
+    "环保产品",
+    "environment-friendly products",
+    "环境与社会责任"
+  ],
+  [
+    "充足的自然资源",
+    "adequate natural resources",
+    "环境与社会责任"
+  ],
+  [
+    "保护自然栖息地",
+    "conserve natural habitat",
+    "环境与社会责任"
+  ],
+  [
+    "节能与环境保护",
+    "energy conservation and environmental protection",
+    "环境与社会责任"
+  ],
+  [
+    "开发可再生资源",
+    "develop renewable resources",
+    "环境与社会责任"
+  ],
+  [
+    "减少温室效应",
+    "reduce the greenhouse effect",
+    "环境与社会责任"
   ],
 
   // ── 首段图画（6）
