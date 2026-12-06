@@ -15,6 +15,8 @@
 //   原稿只动过两处硬错：② 删掉多余的 Contain（原句 Contain … tend 双谓语），⑦ 补冠词 a。
 // v176：新增「环境与社会责任」章（17 张，排在传统文化之后当第二组）。
 //   同一套中译英规则：正面中文、背面原英文短语，不加注释、不加编号；原稿无硬错，一字未改。
+// v178：该章补一句整句（By using your effort…），并按「成整句的排前面、短语跟后面」重排：
+//   4 条整句在前，14 条短语在后；短语之间的相对顺序没动。
 window.ENGLISH_SKELETON_ENTRIES = [
   // ── 传统文化（13，中译英）──
   [
@@ -83,20 +85,10 @@ window.ENGLISH_SKELETON_ENTRIES = [
     "传统文化"
   ],
 
-  // ── 环境与社会责任（17，中译英）──
+  // ── 环境与社会责任（18，中译英；成整句的排前面，短语跟在后面）──
   [
-    "维护和保护环境",
-    "maintain and protect the environment",
-    "环境与社会责任"
-  ],
-  [
-    "不愿承担任何社会责任",
-    "be unwilling to take on any amount of social duty",
-    "环境与社会责任"
-  ],
-  [
-    "捡拾垃圾",
-    "Picking up the litter",
+    "通过努力去改善他人的生活，你才能成就真正有价值而美好的事",
+    "By using your effort to improve the lives of others, you can achieve truly valuable and wonderful things.",
     "环境与社会责任"
   ],
   [
@@ -112,6 +104,21 @@ window.ENGLISH_SKELETON_ENTRIES = [
   [
     "鼓励居民在日常生活中行善，批评那些拒绝承担社会责任的人",
     "encourage residents to do good deeds in daily life and criticize those who refuse to shoulder any social obligation.",
+    "环境与社会责任"
+  ],
+  [
+    "维护和保护环境",
+    "maintain and protect the environment",
+    "环境与社会责任"
+  ],
+  [
+    "不愿承担任何社会责任",
+    "be unwilling to take on any amount of social duty",
+    "环境与社会责任"
+  ],
+  [
+    "捡拾垃圾",
+    "Picking up the litter",
     "环境与社会责任"
   ],
   [
