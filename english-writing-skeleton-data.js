@@ -17,6 +17,7 @@
 //   同一套中译英规则：正面中文、背面原英文短语，不加注释、不加编号；原稿无硬错，一字未改。
 // v178：该章补一句整句（By using your effort…），并按「成整句的排前面、短语跟后面」重排：
 //   4 条整句在前，14 条短语在后；短语之间的相对顺序没动。
+// v179：新增「人工智能使用」章（9 条整句，全部句子，排第三组，即环境章之后）。
 window.ENGLISH_SKELETON_ENTRIES = [
   // ── 传统文化（13，中译英）──
   [
@@ -175,6 +176,53 @@ window.ENGLISH_SKELETON_ENTRIES = [
     "减少温室效应",
     "reduce the greenhouse effect",
     "环境与社会责任"
+  ],
+
+  // ── 人工智能使用（9，中译英）──
+  [
+    "人工智能在现实中对我们生活、工作和学习的正面与负面影响",
+    "the positive and negative effects of AI upon our life, work and learning in reality.",
+    "人工智能使用"
+  ],
+  [
+    "越来越多的年轻人倾向于依赖 AI 瞬间完成作业",
+    "An increasing number of young people tend to rely on AI to complete assignments instantly.",
+    "人工智能使用"
+  ],
+  [
+    "很多人只看重 AI 的效率和快捷答案，却忽视了潜在风险",
+    "So many individuals just focus on AI's efficiency and quick solutions, ignoring the potential risks.",
+    "人工智能使用"
+  ],
+  [
+    "正是对 AI 的过度依赖，让一些用户懒得去批判性、独立地或创造性地思考",
+    "It is over-reliance on AI that causes some users to be too lazy to think critically, independently or creatively.",
+    "人工智能使用"
+  ],
+  [
+    "作为一名备考研究生入学考试的高年级学生，他遇到学术问题只是求助 AI 并照抄生成的答案",
+    "As a senior who is preparing for the national entrance exams for postgraduate studies, he merely turns to AI and copies the generated answers when encountering academic problems.",
+    "人工智能使用"
+  ],
+  [
+    "然而，当他在做模拟考试时，却无法独立应对这些问题",
+    "However, when he is taking a model test, he fails to deal with these problems independently.",
+    "人工智能使用"
+  ],
+  [
+    "不幸的是，他对 AI 的依赖已经构成阻碍他长期学业进步的障碍",
+    "Unfortunately, his reliance on AI has constituted an obstacle that hinders his long-term academic progress.",
+    "人工智能使用"
+  ],
+  [
+    "我们应当把 AI 视为协作伙伴，而不是人类努力的替代品",
+    "It is advisable for us to view AI as a collaborative partner rather than a replacement for human efforts.",
+    "人工智能使用"
+  ],
+  [
+    "AI 在支持教学与学习方面潜力巨大，但它绝不应取代人的思考和努力",
+    "AI has great potential to support teaching and learning, but it should never replace human thinking and hard work.",
+    "人工智能使用"
   ],
 
   // ── 首段图画（6）
