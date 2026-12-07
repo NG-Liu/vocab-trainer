@@ -18,6 +18,7 @@
 // v178：该章补一句整句（By using your effort…），并按「成整句的排前面、短语跟后面」重排：
 //   4 条整句在前，14 条短语在后；短语之间的相对顺序没动。
 // v179：新增「人工智能使用」章（9 条整句，全部句子，排第三组，即环境章之后）。
+// v180：新增「行为与品质」章（18 条短语，照书本 1–18 顺序，排第四组）。
 window.ENGLISH_SKELETON_ENTRIES = [
   // ── 传统文化（13，中译英）──
   [
@@ -223,6 +224,98 @@ window.ENGLISH_SKELETON_ENTRIES = [
     "AI 在支持教学与学习方面潜力巨大，但它绝不应取代人的思考和努力",
     "AI has great potential to support teaching and learning, but it should never replace human thinking and hard work.",
     "人工智能使用"
+  ],
+
+  // ── 行为与品质（18，中译英）──
+  [
+    "培养团队意识",
+    "foster the sense of teamwork",
+    "行为与品质"
+  ],
+  [
+    "加强合作",
+    "strengthen the cooperation",
+    "行为与品质"
+  ],
+  [
+    "损害……的信誉",
+    "damage the credibility of ...",
+    "行为与品质"
+  ],
+  [
+    "需要耐心和毅力",
+    "require patience and perseverance",
+    "行为与品质"
+  ],
+  [
+    "精益求精",
+    "strive for the best",
+    "行为与品质"
+  ],
+  [
+    "对……的无私奉献",
+    "selfless devotion to ...",
+    "行为与品质"
+  ],
+  [
+    "孜孜不倦的努力",
+    "tireless effort",
+    "行为与品质"
+  ],
+  [
+    "付诸行动",
+    "take action",
+    "行为与品质"
+  ],
+  [
+    "克服困难和逆境",
+    "conquer hardships and adversities",
+    "行为与品质"
+  ],
+  [
+    "半途而废",
+    "give up halfway",
+    "行为与品质"
+  ],
+  [
+    "诚信",
+    "honesty and integrity",
+    "行为与品质"
+  ],
+  [
+    "增强/提高自信心",
+    "build/boost one's self-confidence",
+    "行为与品质"
+  ],
+  [
+    "保持乐观",
+    "remain optimistic",
+    "行为与品质"
+  ],
+  [
+    "摆脱悲观情绪",
+    "get rid of pessimistic mood",
+    "行为与品质"
+  ],
+  [
+    "鼓起勇气做某事",
+    "gather the courage to do sth.",
+    "行为与品质"
+  ],
+  [
+    "谨慎做决定",
+    "be prudent in making decisions",
+    "行为与品质"
+  ],
+  [
+    "务实的建议",
+    "down-to-earth advice",
+    "行为与品质"
+  ],
+  [
+    "欲速则不达。",
+    "Haste makes waste.",
+    "行为与品质"
   ],
 
   // ── 首段图画（6）
